@@ -1,10 +1,10 @@
-##a´sfgdhañkdsjgbadkgbj##
+# a´sfgdhañkdsjgbadkgbj
 
 header 1
 ========
 
 _italica_
 **negrita**
-- sjdngjlaf
+* sjdngjlaf
 - ajfdgjadfn
-- asdngojandfj
++ asdngojandfj
